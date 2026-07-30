@@ -1,0 +1,161 @@
+package com.example.ui.components
+
+enum class AppLanguage(val code: String, val flag: String, val displayName: String, val nativeName: String) {
+    ENGLISH("en", "🇺🇸", "English", "English"),
+    PERSIAN("fa", "🇮🇷", "Persian", "فارسی"),
+    AZERBAIJAN("az", "🇦🇿", "Azerbaijani", "Azərbaycanca"),
+    TURKISH("tr", "🇹🇷", "Turkish", "Türkçe"),
+    ARABIC("ar", "🇸🇦", "Arabic", "العربية")
+}
+
+object MaterialLanguageHelper {
+    fun getTranslation(key: String, language: AppLanguage): String {
+        return when (language) {
+            AppLanguage.PERSIAN -> when (key) {
+                "marketplace_title" -> "بازار آنلاین مصالح ساختمانی و راهسازی"
+                "search_placeholder" -> "جستجوی قیر، آسفالت، ماسه، میلگرد..."
+                "buy" -> "خرید"
+                "sell" -> "فروش / ثبت مصالح"
+                "rent" -> "اجاره"
+                "bulk_orders" -> "سفارش عمده"
+                "rfq" -> "استعلام قیمت (RFQ)"
+                "cart" -> "سبد خرید"
+                "wishlist" -> "علاقه‌مندی‌ها"
+                "price_compare" -> "مقایسه قیمت"
+                "nearby_suppliers" -> "تامین‌کنندگان نزدیک"
+                "orders_tracking" -> "پیگیری سفارشات"
+                "discount_coupon" -> "کد تخفیف"
+                "apply" -> "اعمال"
+                "checkout" -> "پرداخت آنلاین و نهایی‌سازی"
+                "invoice_pdf" -> "فاکتور رسمی PDF"
+                "unit_price" -> "قیمت واحد"
+                "delivery_time" -> "زمان تحویل"
+                "seller_info" -> "اطلاعات فروشنده"
+                "specs" -> "مشخصات فنی"
+                "photos_videos" -> "تصاویر و ویدیو"
+                "ratings" -> "امتیاز و نظرات"
+                "add_to_cart" -> "افزودن به سبد"
+                "submit_rfq" -> "ارسال استعلام قیمت"
+                "quantity" -> "مقدار"
+                "total" -> "مجموع"
+                else -> key
+            }
+            AppLanguage.AZERBAIJAN -> when (key) {
+                "marketplace_title" -> "Tikinti və Yol Materialları Bazarı"
+                "search_placeholder" -> "Bitum, asfalt, qum, armatur axtarın..."
+                "buy" -> "Alış"
+                "sell" -> "Satış / Yerləşdir"
+                "rent" -> "Icarə"
+                "bulk_orders" -> "Topdan Sifariş"
+                "rfq" -> "Qiymət Sorğusu (RFQ)"
+                "cart" -> "Səbət"
+                "wishlist" -> "Seçilmişlər"
+                "price_compare" -> "Qiymət Müqayisəsi"
+                "nearby_suppliers" -> "Yaxın Təchizatçılar"
+                "orders_tracking" -> "Sifariş İzləmə"
+                "discount_coupon" -> "Endirim Kuponu"
+                "apply" -> "Tətbiq et"
+                "checkout" -> "Təhlükəsiz Ödəniş"
+                "invoice_pdf" -> "Rəsmi Qaimə PDF"
+                "unit_price" -> "Vahid Qiyməti"
+                "delivery_time" -> "Çatdırılma Müddəti"
+                "seller_info" -> "Satıcı Məlumatı"
+                "specs" -> "Spesifikasiyalar"
+                "photos_videos" -> "Şəkillər və Videolar"
+                "ratings" -> "Reytinq və Rəylər"
+                "add_to_cart" -> "Səbətə Əlavə Et"
+                "submit_rfq" -> "RFQ Göndər"
+                "quantity" -> "Miqdar"
+                "total" -> "Cəmi"
+                else -> key
+            }
+            AppLanguage.TURKISH -> when (key) {
+                "marketplace_title" -> "Yapı ve Yol Malzemeleri Pazarı"
+                "search_placeholder" -> "Bitüm, asfalt, kum, demir ara..."
+                "buy" -> "Satın Al"
+                "sell" -> "Sat / Malzeme Ekle"
+                "rent" -> "Kirala"
+                "bulk_orders" -> "Toplu Sipariş"
+                "rfq" -> "Teklif İste (RFQ)"
+                "cart" -> "Sepetim"
+                "wishlist" -> "Favoriler"
+                "price_compare" -> "Fiyat Karşılaştır"
+                "nearby_suppliers" -> "Yakındaki Tedarikçiler"
+                "orders_tracking" -> "Sipariş Takibi"
+                "discount_coupon" -> "Indirim Kuponu"
+                "apply" -> "Uygula"
+                "checkout" -> "Güvenli Ödeme Yap"
+                "invoice_pdf" -> "Resmi Fatura PDF"
+                "unit_price" -> "Birim Fiyat"
+                "delivery_time" -> "Teslimat Süresi"
+                "seller_info" -> "Satıcı Bilgileri"
+                "specs" -> "Teknik Özellikler"
+                "photos_videos" -> "Fotoğraf & Video"
+                "ratings" -> "Değerlendirmeler"
+                "add_to_cart" -> "Sepete Ekle"
+                "submit_rfq" -> "RFQ Gönder"
+                "quantity" -> "Miktar"
+                "total" -> "Toplam"
+                else -> key
+            }
+            AppLanguage.ARABIC -> when (key) {
+                "marketplace_title" -> "سوق مواد البناء وإنشاء الطرق"
+                "search_placeholder" -> "البحث عن البيتومين، الأسفلت، الرمل، الحديد..."
+                "buy" -> "شراء"
+                "sell" -> "بيع / إضافة مواد"
+                "rent" -> "تأجير"
+                "bulk_orders" -> "طلبات بالجملة"
+                "rfq" -> "طلب عروض أسعار (RFQ)"
+                "cart" -> "سلة الشراء"
+                "wishlist" -> "المفضلة"
+                "price_compare" -> "مقارنة الأسعار"
+                "nearby_suppliers" -> "الموردون القريبون"
+                "orders_tracking" -> "تتبع الطلبات"
+                "discount_coupon" -> "قسيمة الخصم"
+                "apply" -> "تطبيق"
+                "checkout" -> "الدفع الآمن والإتمام"
+                "invoice_pdf" -> "فاتورة رسمية PDF"
+                "unit_price" -> "سعر الوحدة"
+                "delivery_time" -> "وقت التسليم"
+                "seller_info" -> "معلومات البائع"
+                "specs" -> "المواصفات الفنية"
+                "photos_videos" -> "الصور والفيديوهات"
+                "ratings" -> "التقييمات والمراجعات"
+                "add_to_cart" -> "إضافة إلى السلة"
+                "submit_rfq" -> "إرسال طلب السعر"
+                "quantity" -> "الكمية"
+                "total" -> "المجموع"
+                else -> key
+            }
+            AppLanguage.ENGLISH -> when (key) {
+                "marketplace_title" -> "Construction Materials Marketplace"
+                "search_placeholder" -> "Search bitumen, asphalt, sand, rebar..."
+                "buy" -> "Buy"
+                "sell" -> "Sell / Post Material"
+                "rent" -> "Rent"
+                "bulk_orders" -> "Bulk Orders"
+                "rfq" -> "Request Quotation (RFQ)"
+                "cart" -> "Cart"
+                "wishlist" -> "Wishlist"
+                "price_compare" -> "Compare Prices"
+                "nearby_suppliers" -> "Nearby Suppliers"
+                "orders_tracking" -> "Track Delivery"
+                "discount_coupon" -> "Discount Coupon"
+                "apply" -> "Apply"
+                "checkout" -> "Secure Checkout & Pay"
+                "invoice_pdf" -> "Official Invoice PDF"
+                "unit_price" -> "Unit Price"
+                "delivery_time" -> "Delivery Time"
+                "seller_info" -> "Seller Information"
+                "specs" -> "Technical Specifications"
+                "photos_videos" -> "Photos & Videos"
+                "ratings" -> "Ratings & Reviews"
+                "add_to_cart" -> "Add to Cart"
+                "submit_rfq" -> "Submit RFQ"
+                "quantity" -> "Quantity"
+                "total" -> "Total"
+                else -> key
+            }
+        }
+    }
+}

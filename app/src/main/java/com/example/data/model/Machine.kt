@@ -1,0 +1,66 @@
+package com.example.data.model
+
+enum class MachineCategory(val displayName: String, val icon: String) {
+    EXCAVATOR("Excavator", "agriculture"),
+    LOADER("Loader", "precision_manufacturing"),
+    BULLDOZER("Bulldozer", "landscape"),
+    MOTOR_GRADER("Motor Grader", "alt_route"),
+    ROAD_ROLLER("Road Roller", "minor_crash"),
+    ASPHALT_PAVER("Asphalt Paver", "add_road"),
+    DUMP_TRUCK("Dump Truck", "local_shipping"),
+    CRANE("Crane", "align_vertical_top"),
+    BACKHOE_LOADER("Backhoe Loader", "construction"),
+    SKID_STEER("Skid Steer", "agriculture"),
+    WHEEL_LOADER("Wheel Loader", "precision_manufacturing"),
+    CRAWLER_EXCAVATOR("Crawler Excavator", "landscape"),
+    MINI_EXCAVATOR("Mini Excavator", "agriculture"),
+    CONCRETE_PUMP("Concrete Pump", "water_drop"),
+    BATCH_PLANT("Batch Plant", "factory"),
+    ASPHALT_PLANT("Asphalt Plant", "domain"),
+    FORKLIFT("Forklift", "forklift"),
+    TELEHANDLER("Telehandler", "straighten")
+}
+
+enum class ListingType { RENTAL, SALE, AUCTION }
+enum class MachineCondition { NEW, USED, OVERHAULED }
+
+data class Machine(
+    val id: String,
+    val title: String,
+    val category: MachineCategory,
+    val brand: String,
+    val model: String,
+    val year: Int,
+    val workingHours: Int,
+    val condition: MachineCondition,
+    val listingType: ListingType,
+    val hourlyRate: Double = 0.0,
+    val dailyRate: Double = 0.0,
+    val weeklyRate: Double = 0.0,
+    val monthlyRate: Double = 0.0,
+    val salePrice: Double = 0.0,
+    val currency: String = "USD",
+    val countryCode: String = "IR",
+    val city: String = "Tehran",
+    val lat: Double = 35.6892,
+    val lng: Double = 51.3890,
+    val isAvailable: Boolean = true,
+    val ownerName: String,
+    val ownerPhone: String,
+    val ownerRating: Float = 4.8f,
+    val description: String,
+    val specs: Map<String, String> = emptyMap(),
+    val imageUrl: String? = null,
+    val capacity: String = "22 Tons",
+    val attachments: List<String> = listOf("Standard Bucket", "Hydraulic Breaker"),
+    val photoUrls: List<String> = emptyList(),
+    val videoUrls: List<String> = emptyList(),
+    val workingRadiusKm: Int = 100,
+    val operatorIncluded: Boolean = true,
+    val fuelIncluded: Boolean = false,
+    val insuranceInfo: String = "Full Heavy Equipment Comprehensive Insurance #IR-882194",
+    val documentUrls: List<String> = listOf("Registration_Certificate.pdf", "Safety_Inspection_Pass.pdf"),
+    val availableCalendarDates: List<String> = listOf("2026-08-01", "2026-08-02", "2026-08-03", "2026-08-04", "2026-08-05"),
+    val isVerified: Boolean = true,
+    val isFavorite: Boolean = false
+)

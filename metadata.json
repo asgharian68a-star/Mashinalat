@@ -1,0 +1,6 @@
+{
+  "name": "RoadRent",
+  "description": "Heavy Machinery & Construction Equipment Rental, Buy & Sell Marketplace across Middle East & Caucasus",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
